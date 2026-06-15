@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+@theme {
+    --color-bg: #dfdfdf;
+    --color-text: #020202;
+    --color-accent: #3d59ab;
+    --font-rocon: "Roboto Condensed", sans-serif;
+}
+
+
+html {
+    margin: 0;
+    padding: 0;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-rocon);
+}
